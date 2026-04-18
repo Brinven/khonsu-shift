@@ -1,0 +1,25 @@
+{
+  "name": "Nursing — 3x12 Night Shift",
+  "department": "Healthcare",
+  "shortName": "3x12N",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["night"],
+  "platoonOffsets": { "night": 0 },
+  "anchorDate": null,
+  "shiftStart": "19:00",
+  "shiftType": "night",
+  "shiftDurationHours": 12,
+  "cycleLengthDays": 7,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "work" },
+    { "day": 2, "status": "work" },
+    { "day": 3, "status": "off" },
+    { "day": 4, "status": "off" },
+    { "day": 5, "status": "off" },
+    { "day": 6, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Classic nursing 3x12 night shift — three consecutive 12-hour nights (19:00–07:00 next day), then four days off. Pick the first night of a work block as your anchor."
+}

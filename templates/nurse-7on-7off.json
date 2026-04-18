@@ -1,0 +1,33 @@
+{
+  "name": "Nursing — 7-on / 7-off",
+  "department": "Healthcare",
+  "shortName": "7on7off",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["week"],
+  "platoonOffsets": { "week": 0 },
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftType": "day",
+  "shiftOptions": ["day", "night"],
+  "shiftDurationHours": 12,
+  "cycleLengthDays": 14,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "work" },
+    { "day": 2, "status": "work" },
+    { "day": 3, "status": "work" },
+    { "day": 4, "status": "work" },
+    { "day": 5, "status": "work" },
+    { "day": 6, "status": "work" },
+    { "day": 7, "status": "off" },
+    { "day": 8, "status": "off" },
+    { "day": 9, "status": "off" },
+    { "day": 10, "status": "off" },
+    { "day": 11, "status": "off" },
+    { "day": 12, "status": "off" },
+    { "day": 13, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Seven consecutive 12-hour shifts, then seven days off. Common in emergency departments. Pick the first day of a work week as your anchor; choose day or night in the next step."
+}

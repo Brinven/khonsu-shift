@@ -1,0 +1,33 @@
+{
+  "name": "khonsu-shift",
+  "productName": "Khonsu",
+  "version": "1.2.1",
+  "description": "Open-source shift calendar for first responders",
+  "main": "main/main.js",
+  "author": {
+    "name": "Axly's Customs",
+    "email": "skorpiantech@gmail.com"
+  },
+  "license": "MIT",
+  "homepage": "https://khonsu-shift.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Brinven/khonsu-shift.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "dist": "electron-builder --win nsis",
+    "dist:portable": "electron-builder --win portable",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "electron-updater": "^6.3.9",
+    "ical-generator": "^8.0.1"
+  },
+  "devDependencies": {
+    "electron": "^32.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}

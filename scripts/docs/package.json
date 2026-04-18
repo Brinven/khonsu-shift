@@ -1,0 +1,13 @@
+{
+  "name": "khonsu-doc-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internal tool to build Khonsu user manual DOCX",
+  "main": "build-manual.js",
+  "scripts": {
+    "build": "node build-manual.js"
+  },
+  "dependencies": {
+    "docx": "^9.6.1"
+  }
+}

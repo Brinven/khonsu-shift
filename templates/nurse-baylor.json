@@ -1,0 +1,26 @@
+{
+  "name": "Nursing — Baylor (Weekend-Only)",
+  "department": "Healthcare",
+  "shortName": "Baylor",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["weekend"],
+  "platoonOffsets": { "weekend": 0 },
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftType": "day",
+  "shiftOptions": ["day", "night"],
+  "shiftDurationHours": 12,
+  "cycleLengthDays": 7,
+  "days": [
+    { "day": 0, "status": "off" },
+    { "day": 1, "status": "off" },
+    { "day": 2, "status": "off" },
+    { "day": 3, "status": "off" },
+    { "day": 4, "status": "off" },
+    { "day": 5, "status": "work" },
+    { "day": 6, "status": "work" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Baylor program — two 12-hour weekend shifts (Sat + Sun) paid at full-time rate. Anchor should be a Monday. Choose day or night in the next step."
+}

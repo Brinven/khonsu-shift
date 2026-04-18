@@ -1,0 +1,32 @@
+{
+  "name": "Nursing — Rotating Day/Night 12s",
+  "department": "Healthcare",
+  "shortName": "Rotating",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["rotating"],
+  "platoonOffsets": { "rotating": 0 },
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftType": "day",
+  "shiftDurationHours": 12,
+  "cycleLengthDays": 14,
+  "days": [
+    { "day": 0, "status": "work", "shiftStart": "07:00", "shiftType": "day" },
+    { "day": 1, "status": "work", "shiftStart": "07:00", "shiftType": "day" },
+    { "day": 2, "status": "work", "shiftStart": "07:00", "shiftType": "day" },
+    { "day": 3, "status": "off" },
+    { "day": 4, "status": "off" },
+    { "day": 5, "status": "off" },
+    { "day": 6, "status": "off" },
+    { "day": 7, "status": "work", "shiftStart": "19:00", "shiftType": "night" },
+    { "day": 8, "status": "work", "shiftStart": "19:00", "shiftType": "night" },
+    { "day": 9, "status": "work", "shiftStart": "19:00", "shiftType": "night" },
+    { "day": 10, "status": "off" },
+    { "day": 11, "status": "off" },
+    { "day": 12, "status": "off" },
+    { "day": 13, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Alternating week-on-day / week-on-night 12s. 14-day cycle. Per-day shiftStart overrides drive the day/night toggle. Pick the first day shift of a rotation as your anchor."
+}

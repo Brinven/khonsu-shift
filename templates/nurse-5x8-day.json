@@ -1,0 +1,25 @@
+{
+  "name": "Nursing — 5x8 Day (Mon–Fri)",
+  "department": "Healthcare",
+  "shortName": "5x8D",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["day"],
+  "platoonOffsets": { "day": 0 },
+  "anchorDate": null,
+  "shiftStart": "08:00",
+  "shiftType": "day",
+  "shiftDurationHours": 8,
+  "cycleLengthDays": 7,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "work" },
+    { "day": 2, "status": "work" },
+    { "day": 3, "status": "work" },
+    { "day": 4, "status": "work" },
+    { "day": 5, "status": "off" },
+    { "day": 6, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Standard office/clinic nursing schedule — five 8-hour day shifts Mon–Fri, weekends off. Pick a Monday as your anchor."
+}

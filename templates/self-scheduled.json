@@ -1,0 +1,16 @@
+{
+  "name": "Self-Scheduled (Any Role)",
+  "department": null,
+  "shortName": "Self",
+  "category": "selfScheduled",
+  "patternType": "manual",
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftType": "day",
+  "shiftOptions": ["day", "night"],
+  "shiftDurationHours": 12,
+  "cycleLengthDays": 1,
+  "days": [],
+  "leaveTypes": ["pto", "vacation", "sick", "comp"],
+  "notes": "For PRN, float pool, per diem, or anyone without a fixed rotation. The calendar starts blank — tap any day to mark it as a work shift. Pick a default shift type in the next step (day or night); each shift uses that start time, but you can edit individual days later."
+}

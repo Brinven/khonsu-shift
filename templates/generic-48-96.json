@@ -1,0 +1,23 @@
+{
+  "name": "Generic 48/96",
+  "department": null,
+  "shortName": "48/96",
+  "category": "firstResponder",
+  "patternType": "platoon",
+  "platoons": ["A", "B", "C"],
+  "platoonOffsets": { "A": 0, "B": 2, "C": 4 },
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftDurationHours": 24,
+  "cycleLengthDays": 6,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "work" },
+    { "day": 2, "status": "off" },
+    { "day": 3, "status": "off" },
+    { "day": 4, "status": "off" },
+    { "day": 5, "status": "off" }
+  ],
+  "leaveTypes": ["vacation", "sick", "comp"],
+  "notes": "48/96: two consecutive 24-hour shifts back-to-back, then 4 days off. Pick the first of your two-shift block as the anchor."
+}

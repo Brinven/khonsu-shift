@@ -1,0 +1,25 @@
+{
+  "name": "Nursing — 5x8 Night (Mon–Fri)",
+  "department": "Healthcare",
+  "shortName": "5x8N",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["night"],
+  "platoonOffsets": { "night": 0 },
+  "anchorDate": null,
+  "shiftStart": "23:00",
+  "shiftType": "night",
+  "shiftDurationHours": 8,
+  "cycleLengthDays": 7,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "work" },
+    { "day": 2, "status": "work" },
+    { "day": 3, "status": "work" },
+    { "day": 4, "status": "work" },
+    { "day": 5, "status": "off" },
+    { "day": 6, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "8-hour night shift schedule — five nights Mon–Fri (23:00–07:00 next day). Pick a Monday as your anchor."
+}

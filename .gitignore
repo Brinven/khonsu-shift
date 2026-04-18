@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+*.log
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak
+tasks/
+
+# Local Claude Code state (skills, settings) — personal, not part of the project
+.claude/
+
+# Environment and secret files — never commit
+.env
+.env.*
+*.pem
+*.key
+credentials.json

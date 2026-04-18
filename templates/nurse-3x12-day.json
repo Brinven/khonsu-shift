@@ -1,0 +1,25 @@
+{
+  "name": "Nursing — 3x12 Day Shift",
+  "department": "Healthcare",
+  "shortName": "3x12D",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["day"],
+  "platoonOffsets": { "day": 0 },
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftType": "day",
+  "shiftDurationHours": 12,
+  "cycleLengthDays": 7,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "work" },
+    { "day": 2, "status": "work" },
+    { "day": 3, "status": "off" },
+    { "day": 4, "status": "off" },
+    { "day": 5, "status": "off" },
+    { "day": 6, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Classic nursing 3x12 day shift — three consecutive 12-hour day shifts (07:00–19:00), then four days off. Pick the first day of a work block as your anchor."
+}

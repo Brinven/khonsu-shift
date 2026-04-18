@@ -1,0 +1,25 @@
+{
+  "name": "Nursing — Weekend On-Call (Fri 5 PM → Mon 7 AM)",
+  "department": "Healthcare",
+  "shortName": "Wknd-OC",
+  "category": "healthcare",
+  "patternType": "platoon",
+  "platoons": ["weekend"],
+  "platoonOffsets": { "weekend": 0 },
+  "anchorDate": null,
+  "shiftStart": "17:00",
+  "shiftType": "day",
+  "shiftDurationHours": 62,
+  "cycleLengthDays": 7,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "off" },
+    { "day": 2, "status": "off" },
+    { "day": 3, "status": "off" },
+    { "day": 4, "status": "off" },
+    { "day": 5, "status": "off" },
+    { "day": 6, "status": "off" }
+  ],
+  "leaveTypes": ["pto", "sick"],
+  "notes": "Extended weekend on-call shift — Friday 5 PM through Monday 7 AM (62 hours continuous). Anchor on a Friday you are scheduled to work. Calendar will highlight the Friday start day only; Sat and Sun appear off even though you're on duty. iCal export correctly produces a single 62-hour event spanning the full weekend."
+}

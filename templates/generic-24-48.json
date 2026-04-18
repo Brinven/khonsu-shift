@@ -1,0 +1,20 @@
+{
+  "name": "Generic 24/48",
+  "department": null,
+  "shortName": "24/48",
+  "category": "firstResponder",
+  "patternType": "platoon",
+  "platoons": ["A", "B", "C"],
+  "platoonOffsets": { "A": 0, "B": 1, "C": 2 },
+  "anchorDate": null,
+  "shiftStart": "07:00",
+  "shiftDurationHours": 24,
+  "cycleLengthDays": 3,
+  "days": [
+    { "day": 0, "status": "work" },
+    { "day": 1, "status": "off" },
+    { "day": 2, "status": "off" }
+  ],
+  "leaveTypes": ["vacation", "sick", "comp"],
+  "notes": "Classic 3-platoon 24/48. Work 24 on, 48 off. Pick your first known work day in setup."
+}

@@ -1,0 +1,305 @@
+.calendar-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.calendar-topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+  flex-shrink: 0;
+}
+
+.calendar-topbar .title {
+  font-size: 20px;
+  font-weight: 600;
+  min-width: 200px;
+}
+
+.calendar-topbar .nav {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.calendar-topbar .nav button {
+  min-width: 34px;
+  min-height: 34px;
+  padding: 0 var(--space-3);
+}
+
+.calendar-topbar .year-picker {
+  width: auto;
+  min-width: 90px;
+}
+
+.calendar-topbar .toolbar {
+  display: flex;
+  gap: var(--space-2);
+  margin-left: auto;
+  align-items: center;
+}
+
+/* Leave balance bar */
+.balance-bar {
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-5);
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  align-items: center;
+  overflow-x: auto;
+}
+
+.balance-pill {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  min-width: 110px;
+}
+
+.balance-pill .label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.balance-pill .value {
+  font-size: 17px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+
+.balance-pill.low .value { color: #e63946; }
+.balance-pill.vac .value { color: var(--color-vacation); }
+.balance-pill.sick .value { color: var(--color-sick); }
+.balance-pill.comp .value { color: var(--color-comp); }
+.balance-pill.debit .value { color: var(--color-debit); }
+
+/* Grid */
+.calendar-grid-wrap {
+  flex: 1;
+  min-height: 0;
+  padding: var(--space-4) var(--space-5);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.calendar-weekdays .wd {
+  text-align: center;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: .5px;
+  padding: var(--space-1) 0;
+  font-weight: 600;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-auto-rows: minmax(96px, 1fr);
+  gap: var(--space-2);
+  flex: 1;
+  min-height: 0;
+}
+
+.cal-day {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2);
+  min-height: 96px;
+  min-width: 44px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  position: relative;
+  transition: transform .08s ease, box-shadow .12s ease, border-color .12s ease;
+}
+
+.cal-day:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.cal-day:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.cal-day.other-month {
+  opacity: .35;
+  pointer-events: none;
+}
+
+.cal-day.today {
+  border-color: var(--accent);
+  border-width: 2px;
+  padding: calc(var(--space-2) - 1px);
+}
+
+.cal-day .day-num {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cal-day .status-chip {
+  align-self: flex-start;
+  padding: 2px var(--space-2);
+  border-radius: 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--text-on-color);
+  text-transform: uppercase;
+  letter-spacing: .4px;
+}
+
+.cal-day .shift-time {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+.cal-day .note-indicator {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.cal-day .holiday-indicator {
+  font-size: 10px;
+  color: var(--color-debit);
+}
+
+/* Status chips */
+.status-work .status-chip { background: var(--color-work); }
+.status-off .status-chip { background: var(--color-off); }
+.status-kelly .status-chip { background: var(--color-kelly); }
+.status-vacation .status-chip { background: var(--color-vacation); color: #3a1f00; }
+.status-sick .status-chip { background: var(--color-sick); color: #1a3f45; }
+.status-comp .status-chip { background: var(--color-comp); }
+.status-debit .status-chip { background: var(--color-debit); color: #3a2500; }
+.status-unknown .status-chip { background: var(--color-unknown); }
+
+/* Subtle color band on left edge for status */
+.cal-day.status-work { border-left: 3px solid var(--color-work); padding-left: calc(var(--space-2) - 2px); }
+.cal-day.status-off { border-left: 3px solid var(--color-off); padding-left: calc(var(--space-2) - 2px); }
+.cal-day.status-kelly { border-left: 3px solid var(--color-kelly); padding-left: calc(var(--space-2) - 2px); }
+.cal-day.status-vacation { border-left: 3px solid var(--color-vacation); padding-left: calc(var(--space-2) - 2px); }
+.cal-day.status-sick { border-left: 3px solid var(--color-sick); padding-left: calc(var(--space-2) - 2px); }
+.cal-day.status-comp { border-left: 3px solid var(--color-comp); padding-left: calc(var(--space-2) - 2px); }
+.cal-day.status-debit { border-left: 3px solid var(--color-debit); padding-left: calc(var(--space-2) - 2px); }
+
+/* =================== Day / night shift visual variants =================== */
+/* Body attribute [data-shift-style] selects which variant is active:
+   accent (default): colored top border + sun/moon glyph shown next to chip label
+   tint: translucent warm/cool background wash on work cells
+   text: no visual at all, rely on printed shift times */
+
+.shift-glyph {
+  margin-right: 4px;
+  font-size: 11px;
+}
+
+/* --- accent mode: top border + glyph --- */
+body[data-shift-style="accent"] .cal-day.shift-day {
+  border-top: 2px solid #f4a261;
+}
+body[data-shift-style="accent"] .cal-day.shift-night {
+  border-top: 2px solid #7a9cc6;
+}
+
+/* --- tint mode: warm / cool wash --- */
+body[data-shift-style="tint"] .cal-day.shift-day {
+  background: linear-gradient(180deg, rgba(244, 162, 97, 0.12) 0%, rgba(244, 162, 97, 0.04) 100%);
+}
+body[data-shift-style="tint"] .cal-day.shift-night {
+  background: linear-gradient(180deg, rgba(69, 123, 157, 0.16) 0%, rgba(69, 123, 157, 0.05) 100%);
+}
+body[data-shift-style="tint"] .shift-glyph { display: none; }
+
+/* --- text mode: hide glyph, no border/tint changes --- */
+body[data-shift-style="text"] .shift-glyph { display: none; }
+
+/* Day detail modal */
+.day-detail .date-heading {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: var(--space-1);
+}
+
+.day-detail .status-line {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-4);
+}
+
+.day-detail .leave-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.day-detail .leave-buttons button {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-2) var(--space-5);
+  border-top: 1px solid var(--border);
+  background: var(--bg-subtle);
+  flex-shrink: 0;
+  font-size: 11px;
+  flex-wrap: wrap;
+}
+
+.legend .legend-item {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--text-secondary);
+}
+
+.legend .swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}

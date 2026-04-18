@@ -1,0 +1,42 @@
+appId: com.axlyscustoms.khonsu
+productName: Khonsu
+copyright: Copyright © 2026 Axly's Customs
+
+directories:
+  output: build
+  buildResources: assets
+
+files:
+  - main/**/*
+  - renderer/**/*
+  - templates/**/*
+  - package.json
+  - "!**/*.md"
+
+asarUnpack:
+  - node_modules/better-sqlite3/**/*
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: assets/icon.ico
+  artifactName: "Khonsu-Setup-${version}-${arch}.${ext}"
+
+nsis:
+  oneClick: true
+  perMachine: false
+  allowToChangeInstallationDirectory: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "Khonsu"
+
+portable:
+  artifactName: "Khonsu-${version}-portable.${ext}"
+
+publish:
+  provider: github
+  owner: Brinven
+  repo: khonsu-shift
